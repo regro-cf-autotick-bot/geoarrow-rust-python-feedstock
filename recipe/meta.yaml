@@ -9,7 +9,7 @@ source:
   sha256: 68e0db3c5752dbe913a6d2a10e8e5e90cf7dc4cfca6ebdc0cb196d0b084271a4
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   - name: geoarrow-rust-core
